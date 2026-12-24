@@ -24,7 +24,7 @@ dependencies {
 val pitest = configurations.create("pitest")
 
 dependencies {
-    pitest("org.pitest:pitest-command-line:1.30.2")
+    pitest("org.pitest:pitest-command-line:1.31.0")
 }
 
 tasks.register<JavaExec>("mutationTest") {
